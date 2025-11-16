@@ -1,0 +1,23 @@
+node_modules/
+.wwebjs_auth/
+.env
+*.log
+.DS_Store
+package-lock.json
+
+# Electron builds
+dist/
+build/
+
+# Android builds
+android/
+*.apk
+*.aab
+
+# Capacitor
+.capacitor/
+
+# IDE
+.idea/
+.vscode/
+

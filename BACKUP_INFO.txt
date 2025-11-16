@@ -1,0 +1,38 @@
+WhatsApp Multi-Account Manager - Backup Information
+====================================================
+
+Backup Created: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')
+
+Project Files Included:
+- package.json (Dependencies configuration)
+- package-lock.json (Locked dependency versions)
+- server.js (Main server file)
+- start-server.bat (Easy server startup script)
+- README.md (Project documentation)
+- QUICK_START.md (Quick start guide)
+- .gitignore (Git ignore rules)
+- public/index.html (Main HTML file)
+- public/app.js (Frontend JavaScript)
+- public/styles.css (Styling)
+
+Features in this Backup:
+✅ Multiple WhatsApp account management
+✅ QR code scanning for authentication
+✅ Profile picture and phone number display
+✅ Chat listing and messaging
+✅ Right-click context menu (Reload/Delete)
+✅ Chat persistence and restoration
+✅ Real-time messaging via Socket.io
+✅ Beautiful professional UI
+
+To Restore:
+1. Copy all files to a new directory
+2. Run: npm install
+3. Run: npm start or node server.js
+4. Open browser to http://localhost:8080
+
+Note: This backup does NOT include:
+- node_modules (run npm install to restore)
+- .wwebjs_auth (WhatsApp session data - will be recreated)
+- server.log (log files)
+
